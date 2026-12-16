@@ -10,6 +10,9 @@ Maths
 * [[prime-numbers]]
 * [[linear-algebra]]
 
+* [Six Math Essentials](https://teorth.github.io/tao-web/six-math-essentials.html) 2026 Terence Tao
+    * > In Six Math Essentials, the renowned mathematician and Fields Medalist Terence Tao introduces readers to six central concepts that have guided mathematicians from antiquity to the frontiers of what we know today and now help us make sense of our complex world. This slim, elegant volume explores numbers as the gateway to quantitative thinking; algebra as the gateway to abstraction; geometry as a way to calculate beyond what we can see; probability as a tool to navigate uncertainty with rigorous thinking; analysis as a means to tame the very large or the very small; and dynamics as the mathematics of change.
+
 * [Linear_Programming_-_Ice_Cream_Blending](https://bitsavers.org/pdf/ibm/generalInfo/E20-0156-0_Linear_Programming_-_Ice_Cream_Blending.pdf)
     * 1970? IBM document about ice cream yields
 

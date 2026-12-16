@@ -6,6 +6,9 @@ Open Source
     * [[digital-sovereignty]]
     * [[open-hardware]]
 
+* [From Linux to Wikipedia: How Volunteers Build the Internet](https://thereader.mitpress.mit.edu/from-linux-to-wikipedia-how-volunteers-build-the-internet/)
+    * Peer production is responsible for some of the most valuable online resources, challenging the authority of firms, markets, and government bureaucracies.
+
 * [The challenge of maintaining curl](https://lwn.net/Articles/1034966/)
     * Volunteers overloaded with work request for they do for free because big companies rely on their software
 

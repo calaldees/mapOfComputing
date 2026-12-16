@@ -1,6 +1,9 @@
 AI Code Agents
 ==============
 
+* [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
+    * Loop Engineering aims to design loops that allow AI to work autonomously, evaluate results, and provide corrections. Repeatedly.
+
 * [ponytail](https://ponytail.dev/) ruleset
     * > A ruleset that makes your AI coding agent write the least code that works — like a senior dev who's been paged at 3am one too many times.
     1. Does this need to exist? Speculative need = skip it. (YAGNI)

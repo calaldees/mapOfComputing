@@ -48,6 +48,8 @@ History of Graphics
 
 * [IBM, sonic delay lines, and the history of the 80×24 display](https://www.righto.com/2019/11/ibm-sonic-delay-lines-and-history-of.html)
 
+* [Photographic VR at 30 fps on a 90 MHz Pentium in 1994](https://colo.to/vtv.html)
+
 [graphics-hardware]: graphics-hardware.md "Graphics Hardware"
 [assembly]: assembly.md "Assembly Code"
 [cpu]: cpu.md "CPU"

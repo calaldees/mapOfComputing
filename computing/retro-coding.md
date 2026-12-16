@@ -4,6 +4,8 @@ Retro-coding
 * see also
     * [[history-games-teardown]]
 
+* [CODE IS JUST](https://dancingmonkeys.substack.com/p/code-is-just) - Why the "greatest ever Twitter thread" is just like the BMX bike I won
+
 Coding on old machines
 * [8bitworkshop.com](https://8bitworkshop.com/)
     * Online IDE in browser for coding 8bit systems!

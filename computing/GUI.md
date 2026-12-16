@@ -1,6 +1,22 @@
 Graphical User Interfaces
 =========================
 
+* See also
+    * [[retro-gui]]
+
+* [KDE: The Documentary](https://tube.kockatoo.org/w/fFinNHfanLT7aBEb2B8y4c) 2026?
+    * [[open-source]]
+
+* [Uniform](https://github.com/rkaehn/uniform#motivation)
+    * A 250kb GUI framework that can use JS or C bindings. Full WASM compiled.
+    * The same on all platforms with a tiny tiny footprint.
+    * [HN Comments](https://news.ycombinator.com/item?id=50401844)
+        * > The problem here is all the OS features are discarded. Can't insert password from password manager because to do so the page would need to access to passwords. Can't use the user dictionary because to do so would be a privacy issue. Doesn't support CJK and other languages that require an input method editor. etc....
+          > It also means a platform's features are not duplicated so your app's behavior sticks out as having a different experience from everything else the user does making it frustrating.
+          > That said, if you want see an app in WebGL/WASM where the browser is rendering everything there's https://earth.google.com as a high end example. It has most of the issues just mentioned as well as the fact that nothing is selectable by default. Want to copy a name so you can paste it into your search engine of choice. NO! Want to right click on a foreign name to find out how to pronounce it? NO! etc....
+        * > This is also the first thing I noticed. Cannot copy with CTRL-C, cannot swipe left to get back (though that might just be a event listener problem), right click menu doesn't show any of my usual options, etc.
+
+
 Are hard
 * [The complexity that lives in the GUI](https://blog.royalsloth.eu/posts/the-complexity-that-lives-in-the-gui/)
     * Possible solutions to state
@@ -14,6 +30,10 @@ Are hard
     * We have not reach desktop perfection
     * We have not explored what GUI can do with the huge displays we have today
         * Prototype examples of center of the screen used, and many sub-screens at the sides. Maybe the smaller screens could auto transition to widgets.
+
+* [No More Icons In Every Menu By Default](https://blog.jim-nielsen.com/2026/icons-in-every-menu/)
+    * Apple tried it, and went back on the guidelines
+    * What _icon_ do you put for Monday? It's makes no sense
 
 * [OS Screenshots - though the ages](http://www.typewritten.org/Media/)
     * [[retro-graphics]]
@@ -54,26 +74,14 @@ GTK
 
 [GTK4 for Graphical User Interfaces in NIM](http://ssalewski.de/gtkprogramming.html)
 
-Pixel GUI
----------
-
-* [SelectButton.net: Pixel GUIs](https://selectbutton.net/t/pixel-guis/2554)
-    * Forum thread of people showing examples of custom old pixel guis that look amazing
-    * dupe link from [[history-of-graphics]]
-
-* [The RISC OS GUI](http://telcontar.net/Misc/GUI/RISCOS/)
-    * Ahead of it's time? Fascinating breakdown with loads of example images
-
-* [GUI Wonderland](https://blisscast.wordpress.com/tag/gui-wonderland/)
-    * A set of articles about retro gui's
-
 
 [html]: html.md "html"
 [css]: css.md "CSS"
 [javascript]: javascript.md "javascript (ECMAScript)"
-[history-of-graphics]: history-of-graphics.md "History of Graphics"
 
 
 
 
 [retro-graphics]: retro-graphics.md "Retro-Graphics.md"
+[retro-gui]: retro-gui.md "Retro GUI"
+[open-source]: open-source.md "Open Source"

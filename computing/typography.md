@@ -87,6 +87,8 @@ Fonts
     * [A few interesting modern pixel fonts](https://unsung.aresluna.org/a-few-interesting-modern-pixel-fonts/)
         * [ANALOG MONO](https://gleeson.itch.io/analog-mono)
             * Recommended Font Size: 20px
+    * [bitmapped_vs_vector_fonts.md](https://gist.github.com/abainbridge/a4b2647ea91e661a7576417bd98f1695)
+        * bitmaps have no aliasing and are just sharper
 * TrueType (only black and white flat)
     * Rendering
         * [Writing a TrueType font renderer](https://axleos.com/writing-a-truetype-font-renderer/)
@@ -102,6 +104,9 @@ Fonts
 * Uniwidth/Multiplex/Duplexed/Equal-width
     * [Uniwidth typefaces for interface design](https://uxdesign.cc/uniwidth-typefaces-for-interface-design-b6e8078dc0f7)
 * Monospace
+    * [OpenMono](https://openmono.com/)
+    * [Intel One Mono](https://github.com/intel/intel-one-mono)
+    * [Nordwand-Mono](https://github.com/tywr/Nordwand-Mono)
     * [the-monospace-web](https://owickstrom.github.io/the-monospace-web/)
         * Using fixed with fonts for layout - web - from markdown
     * [Coding with Character](https://realdougwilson.com/writing/coding-with-character)

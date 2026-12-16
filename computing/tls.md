@@ -13,4 +13,6 @@ TLS
 * [I’ve factored the RSA keys of a Certificate Authority...from the 90s.](https://mcpherrin.ca/2026/09/07/rsa.html)
     * [[cryptography]]
 
+* [TLS in plain English](https://tldrtls.com/)
+
 [cryptography]: cryptography.md "Cryptography"

@@ -13,5 +13,10 @@ Reverse Engineering
 
 * [Reverse Engineering My ADHD Test|](https://nullpt.rs/reverse-engineering-adhd-test)
 
-[assembly]: assembly.md "Assembly Code"
+* [Reverse-engineering the 8086 processor's address and data pin circuits](https://www.righto.com/2023/07/8086-pins.html)
+    * [[processors]]
+    * [[retro-hardware]]
 
+[assembly]: assembly.md "Assembly Code"
+[processors]: processors.md "Processors"
+[retro-hardware]: retro-hardware.md "Retro Hardware"

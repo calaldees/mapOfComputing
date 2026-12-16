@@ -5,6 +5,9 @@ Pixel Art
     * One of the greatest pixel artists of all time
     * [[monkey-island-ega]]
 
+* [How to Make Real Pixel Art Games with AI](https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai)
+    * The rules that make it work
+
 * [#PixelArt](https://twitter.com/hashtag/PixelArt?src=hashtag_click)
 * [How I make graphics for retro systems and retro-styled games](http://nicole.express/2021/how-i-handle-graphics.html) Nicole Express 2021
     * Build your own tools? Modern editors are poor for this

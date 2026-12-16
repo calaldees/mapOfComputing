@@ -4,6 +4,8 @@ Software Engineering Metrics
     * [[productivity]]
     * [[leadership]] -> OKR's
 
+* Lead Dev: [Stop measuring developer productivity Start measuring friction instead.](https://leaddev.com/reporting/stop-measuring-developer-productivity) Sandeep Khandelwal Nov 2026
+
 * [The Economics of Software Teams: Why Most Organizations Are Flying Blind](https://www.viktorcessan.com/the-economics-of-software-teams/) - What a Team Actually Costs
 
 #metrics

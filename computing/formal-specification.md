@@ -1,6 +1,9 @@
 Formal Specification
 ====================
 
+* [To save software engineering from LLMs, we need a mainstream verifiable language](https://blainehansen.me/post/mainstream-verifiable-language/) Nov 2026
+    * The culture of software engineering has to change, and that will take many different projects to achieve.
+
 * [Formal Methods of Software Design](http://www.cs.utoronto.ca/~hehner/FMSD/) an online course by Eric Hehner
 
 * [TLA+](https://learntla.com/)
